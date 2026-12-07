@@ -1,0 +1,9 @@
+.env
+uploads/vehicles/*
+uploads/brands/*
+uploads/trade-ins/*
+storage/logs/*
+storage/credit-docs/*
+!storage/credit-docs/.htaccess
+scratch/
+!.gitkeep

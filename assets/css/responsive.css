@@ -1,0 +1,203 @@
+/* Tablet */
+@media (max-width: 1023px) {
+    .grid-cols-3, .grid-cols-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    
+    /* Sidebar responsive */
+    .sidebar {
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+    .sidebar.active {
+        transform: translateX(0);
+    }
+    .sidebar-close { display: block; }
+    .sidebar-overlay.active { display: block; }
+    
+    .dashboard-main { margin-left: 0; }
+    
+    /* Vehicle grid (2 columns on tablet with 24px gap) */
+    .vehicle-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .stats-grid-compact { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trust-grid { grid-template-columns: repeat(2, 1fr); }
+    .promo-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-grid { grid-template-columns: repeat(2, 1fr); }
+    
+    /* Precision Velocity Layouts on Tablet */
+    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+    .hero-showcase { max-width: 520px; margin: 0 auto; }
+    .hero-careda-grid { grid-template-columns: 1fr; gap: 36px; }
+    .hero-showcase-box { max-width: 540px; margin: 0 auto; width: 100%; }
+    .filter-dock-row { grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .dock-submit-btn { grid-column: span 3; width: 100%; height: 42px; }
+    .careda-grid-3 { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .browse-split-grid { grid-template-columns: 1fr; gap: 24px; }
+    .why-garasigo-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .finance-promo-grid { grid-template-columns: 1fr; }
+    .finance-promo-art { display: none; }
+    .contact-bar-box { flex-direction: column; align-items: flex-start; gap: 20px; }
+    .contact-bar-items { gap: 20px; }
+    .footer-careda-grid { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+    .credit-simulation-grid { grid-template-columns: 1fr; gap: 24px; }
+    .sticky-result-card { position: static; }
+    .insurance-layout-grid { grid-template-columns: 1fr; gap: 24px; }
+    .insurance-summary-card { position: static; }
+    .insurance-products-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .compare-spec-col { width: 180px; min-width: 160px; font-size: 13px; }
+    .compare-data-col { min-width: 220px; font-size: 13px; }
+    .compare-slots-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .compare-presets-grid { grid-template-columns: 1fr; }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .grid-cols-2, .grid-cols-3, .grid-cols-4 {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+    
+    .container { padding: 0 16px; }
+    
+    /* Hero responsive */
+    .hero { padding: 60px 0 48px; }
+    .hero-title { font-size: 36px; line-height: 42px; }
+    .hero-subtitle { font-size: 16px; }
+    .hero-actions { flex-direction: column; }
+    .hero-actions .btn { width: 100%; }
+    .hero-stats { gap: 24px; }
+    .hero-stat-number { font-size: 22px; }
+    
+    /* Typography */
+    .headline-xl { font-size: 26px; line-height: 34px; }
+    .headline-lg { font-size: 22px; }
+    
+    .section { padding: 40px 0; }
+    
+    /* Cards */
+    .card-body, .card-header, .card-footer { padding: 16px; }
+    .data-table th, .data-table td { padding: 12px 16px; }
+    
+    /* Navbar mobile */
+    .navbar-menu {
+        display: none;
+        position: fixed;
+        top: 72px;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: var(--white);
+        flex-direction: column;
+        padding: 24px;
+        gap: 4px;
+        z-index: 999;
+        overflow-y: auto;
+    }
+    .navbar-menu.active { display: flex; }
+    .navbar-actions { display: none; }
+    .navbar-actions-mobile { 
+        display: flex;
+        flex-direction: column;
+        margin-top: 24px;
+        padding-top: 24px;
+        border-top: 1px solid var(--border);
+    }
+    .navbar-toggler { display: flex; }
+    
+    .nav-dropdown {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .nav-dropdown-btn {
+        width: 100%;
+        justify-content: space-between;
+        padding: 10px 16px;
+    }
+    .nav-dropdown-menu {
+        position: static;
+        box-shadow: none;
+        border: 1px solid var(--border);
+        background: var(--surface);
+        margin: 4px 0 8px 8px;
+        width: calc(100% - 8px);
+    }
+    .nav-dropdown-menu.show {
+        display: block;
+    }
+    
+    /* Grids */
+    .vehicle-grid { grid-template-columns: repeat(1, 1fr); }
+    .condition-grid { grid-template-columns: 1fr; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .trust-grid { grid-template-columns: repeat(1, 1fr); }
+    .promo-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    
+    /* Precision Velocity Layouts on Mobile */
+    .hero-careda { padding: 44px 0 56px; }
+    .hero-careda-title { font-size: 32px; line-height: 1.2; }
+    .hero-careda-subtitle { font-size: 15px; }
+    .hero-careda-actions { flex-direction: column; width: 100%; }
+    .hero-careda-actions .btn { width: 100%; text-align: center; }
+    .hero-careda-stats { grid-template-columns: 1fr; gap: 14px; }
+    .hero-showcase-box { aspect-ratio: 4 / 3; }
+    .hero-showcase-bottom { flex-direction: column; align-items: flex-start; gap: 8px; }
+    .showcase-info-right { text-align: left; }
+    .dock-wrapper { margin-top: -20px; margin-bottom: 36px; }
+    .filter-dock-container { padding: 16px; }
+    .filter-dock-row { grid-template-columns: 1fr; gap: 12px; }
+    .dock-submit-btn { grid-column: span 1; width: 100%; height: 44px; }
+    .careda-grid-3 { grid-template-columns: 1fr; gap: 20px; }
+    .careda-card-buttons { grid-template-columns: 1fr; gap: 8px; }
+    .brands-quick-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .category-quick-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .why-garasigo-grid { grid-template-columns: 1fr; gap: 14px; }
+    .finance-promo-content { padding: 36px 20px; }
+    .finance-promo-title { font-size: 24px; }
+    .finance-promo-art { display: none; }
+    .contact-bar-box { padding: 20px; flex-direction: column; align-items: stretch; }
+    .contact-bar-items { flex-direction: column; align-items: flex-start; gap: 16px; }
+    .footer-careda-grid { grid-template-columns: 1fr; gap: 28px; }
+    .footer-bottom-row { flex-direction: column; align-items: flex-start; gap: 12px; }
+    .credit-simulation-grid { grid-template-columns: 1fr; gap: 20px; }
+    .insurance-layout-grid { grid-template-columns: 1fr; gap: 20px; }
+    .insurance-products-grid { grid-template-columns: 1fr; gap: 16px; }
+    .simulation-header h1 { font-size: 26px; line-height: 32px; }
+    .result-hero-amount { font-size: 26px; }
+    .compare-spec-col { width: 140px; min-width: 130px; padding: 12px 14px; font-size: 13px; }
+    .compare-data-col { min-width: 200px; padding: 12px 14px; font-size: 13px; }
+    .compare-hero-box { padding: 20px; }
+    .compare-header-title { font-size: 24px; }
+    .compare-slots-grid { grid-template-columns: 1fr; gap: 16px; }
+    .compare-slot-actions { grid-template-columns: 1fr; }
+    .compare-empty-wrapper { padding: 36px 16px; }
+    .compare-presets-grid { grid-template-columns: 1fr; }
+    
+    /* Dashboard */
+    .dashboard-header { padding: 14px 16px; }
+    .dashboard-content { padding: 14px 16px; }
+    .dashboard-title { font-size: 18px; }
+    .alerts-container { padding: 0 16px; }
+    .dashboard-quick-bar { flex-direction: column; align-items: stretch; gap: 10px; padding: 10px 12px; }
+    .quick-bar-actions { width: 100%; justify-content: flex-start; }
+    .stats-grid-compact { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    
+    /* CTA */
+    .cta-card { padding: 40px 24px; }
+    .cta-actions { flex-direction: column; }
+    .cta-actions .btn { width: 100%; }
+    
+    /* Quick actions */
+    .quick-actions { flex-direction: column; }
+    .quick-action-btn { width: 100%; }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+    .stats-grid { grid-template-columns: 1fr; }
+    .stats-grid-compact { grid-template-columns: 1fr; }
+    .brand-grid { gap: 16px; }
+    .hero-stats { flex-direction: column; gap: 16px; }
+}
